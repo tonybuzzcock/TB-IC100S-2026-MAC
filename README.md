@@ -14,7 +14,7 @@ modelled from the *IC100-S Circuit Diagram* (in `Docs/`) and which values are es
 | Upper band | Channel 1: **Sustain, Presence, Treble, Bass, Volume** — Channel 2: **Brilliance, Treble, Bass, Volume** |
 |---|---|
 | Switch row | **Sustain** slide, **Ch 1 Input** Normal/Bright rocker, **Ch 1** on rocker, **Studio/Stage** slide, **Ch 2 Input** Normal/Bright rocker, **Ch 2** on rocker, red **Mains** rocker |
-| Plugin strip | **Speaker** (miked 2x12 or speaker terminals), **Input** ±12 dB, **Output** ±24 dB, 8 presets, readout |
+| Plugin strip | **Speaker** (miked 2x12 or speaker terminals), **Boost** 0 to +24 dB (clean gain before the amp, for guitars recorded through a clean line input), **Input** ±12 dB, **Output** ±24 dB, 8 presets, readout |
 
 Every switch lights up on its engaged side. **Mains** off passes the dry signal, time-aligned.
 
